@@ -52,6 +52,6 @@
 
 - Rodada 1 (antes de tirar holdings): corte 70 e teto R$ 50 mi com 27/27. A Kobana acertava pelo motivo errado: o CNAE secundário dela é 6462-0/00 (holdings), na divisão 64, mas não é serviço financeiro.
 - Rodada 2 (esta): holdings (grupo 646) fora da regra de atividade, por decisão do Idalgo. Corte 70 cai para 26/27: a Kobana vira falso negativo (nota 60), porque nos dados da Receita ela é só empresa de software. Corte 60 volta a 27/27.
-- Decisão do corte: pendente com o Idalgo (manter 70 e aceitar a Kobana como limite da regra, ou baixar para 60).
+- Decisão do corte (Idalgo, 2026-12-14): manter 70. A Kobana fica registrada como limite da regra: dados da Receita não identificam fintechs registradas só como software. Próxima versão: pesquisa com IA para esse sinal.
 - Cuidado: o "esperado" foi dado depois de ver as notas, então os acertos estão otimistas. Próximos casos devem ser julgados antes de rodar.
 - Sem caso de empresa inativa com CNPJ conferido; esse cenário fica nos testes automáticos.
