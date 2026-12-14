@@ -15,7 +15,7 @@ Resultado: 5 de 5 com o resultado esperado; critérios 2, 3 e 4 com ✓ em todos
 ## Limites desta rodada
 - Critério 1 (ordem das ferramentas) marcado "~": só a resposta final foi trazida, não o registro das chamadas. Evidência indireta: as notas e motivos batem exatamente com pontuar_icp e os 3 registros no CRM têm CNPJ, nota e motivos, o que só enviar_para_crm grava.
 - Só 5 dos 27 casos. A rodada com os 27 fica para depois, de preferência com o registro das chamadas.
-- O juiz foi o mesmo modelo que construiu o projeto; a revisão humana do Idalgo ainda não foi feita.
+- O juiz foi o mesmo modelo que construiu o projeto. Revisão humana: o Idalgo revisou os 5 casos e concordou com todos (2026-12-14).
 
 ## Observação da resposta
 O assistente apontou sozinho dois casos no limite: Transfeera exatamente no corte (70) e Efí com capital perto do teto (R$ 48,2 mi de R$ 50 mi). As duas observações estão corretas e vêm dos dados.

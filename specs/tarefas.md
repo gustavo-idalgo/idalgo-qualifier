@@ -21,7 +21,7 @@ Cada tarefa vira um commit (ou PR) e cita o que atende. Uma tarefa só começa q
 
 - [x] **T8. Casos do eval.** O Idalgo escolhe cerca de 20 CNPJs reais (fintechs, bancos, outros setores, inativas) e diz para cada um se qualifica e por quê. Atende: A2.
 - [x] **T9. Eval da pontuação e calibração.** `rodar_eval.py` compara o esperado com o obtido e testa cortes 60, 70 e 80 e a faixa de capital. Registrar a escolha e o motivo. Atende: A1, A2, R6. Feito: 27 casos; corte 70 e teto R$ 50 mi mantidos, com 26/27 depois de tirar holdings (a Kobana é o limite conhecido da regra); leitura e cuidados em `evals/resultados/pontuacao-2026-12-14.md`.
-- [ ] **T10. Rodada completa com juiz.** Pedido completo no assistente para os 20 casos, juiz com a rubrica de 4 critérios e revisão humana de uma amostra. Resultado em `evals/resultados/`. Atende: A3 e o cenário "rodada completa do eval". Parcial em 2026-12-14: 5 de 5 casos certos, critérios 2 a 4 ✓; falta o registro das chamadas (critério 1), os outros 22 casos e a revisão humana.
+- [ ] **T10. Rodada completa com juiz.** Pedido completo no assistente para os 20 casos, juiz com a rubrica de 4 critérios e revisão humana de uma amostra. Resultado em `evals/resultados/`. Atende: A3 e o cenário "rodada completa do eval". Parcial em 2026-12-14: 5 de 5 casos certos, critérios 2 a 4 ✓; revisão humana do Idalgo: concorda com os 5; falta o registro das chamadas (critério 1) e os outros 22 casos.
 
 ## Etapa 4: publicação
 
