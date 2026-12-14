@@ -68,7 +68,7 @@ O campo de porte da Receita só traz micro empresa, empresa de pequeno porte ou 
 |---|---|---|
 | Situação | trava | Se não estiver "ATIVA": nota 0 e "não qualificada" (requisito) |
 | Atividade | 40 | CNAE principal nas divisões 64 ou 66 (serviços financeiros e auxiliares): 40. CNAE principal de software ou dados (62 ou 63) com algum CNAE secundário nas divisões 64 ou 66: 30 (muitas fintechs se registram como empresa de software). Outros: 0 |
-| Tamanho | 30 | Porte "DEMAIS" e capital social dentro da faixa: 30. Porte "DEMAIS" fora da faixa: 15. Outros: 0 |
+| Tamanho | 30 | Porte "DEMAIS" e capital social dentro da faixa: 30. Abaixo da faixa: 0. **Acima da faixa: trava, não qualifica** ("grande demais para o ICP"), decidido em 2026-12-14 depois de ver Itaú e Bradesco qualificando. Outros portes: 0 |
 | Região | 30 | UF em SP, RJ, MG ou ES: 30. Outras: 0 |
 
 Corte: 70 (R5), calibrado pelo eval (R6). Com esses pesos, para chegar a 70 a empresa precisa da atividade (40) e de região ou tamanho completos.
@@ -102,6 +102,6 @@ Cada critério devolve o motivo em texto. Exemplo: "+40: atividade principal 649
 
 ## 8. Decisões do Idalgo (2026-12-14)
 
-1. Tamanho = porte "DEMAIS" + faixa de capital social: aceito. Faixa inicial: R$ 500 mil a R$ 50 milhões, calibrada pelo eval como o corte. Motivo: "DEMAIS" já indica faturamento acima de R$ 4,8 milhões/ano (LC 123/2006, art. 3º, II); o piso tira estruturas mínimas e o teto tira bancos e grandes instituições. Capital social é sinal fraco, por isso "DEMAIS" fora da faixa ainda vale 15.
+1. Tamanho = porte "DEMAIS" + faixa de capital social: aceito. Faixa inicial: R$ 500 mil a R$ 50 milhões, calibrada pelo eval como o corte. Motivo: "DEMAIS" já indica faturamento acima de R$ 4,8 milhões/ano (LC 123/2006, art. 3º, II); o piso tira estruturas mínimas e o teto tira bancos e grandes instituições. Atualização de 2026-12-14: os 15 pontos para quem ficava fora da faixa deixavam bancos grandes passarem; o teto virou trava e o piso vale 0. O eval testa tetos de R$ 50 milhões, R$ 200 milhões e R$ 1 bilhão.
 2. Regra de software com CNAE financeiro secundário (30 pontos): aceita. Seguros (divisão 65) fora.
 3. Pesos 40, 30 e 30: aceitos.

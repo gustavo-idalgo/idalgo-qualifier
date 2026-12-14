@@ -36,13 +36,16 @@ def _tamanho(e: Empresa, c: dict) -> ResultadoCriterio:
     if e.porte != c["porte"]:
         return ResultadoCriterio("tamanho", 0, f"0: porte {e.porte}, abaixo do ICP")
     if e.capital_social is None:
-        n = c["pontos_fora_da_faixa"]
-        return ResultadoCriterio("tamanho", n, f"+{n}: porte {e.porte}; capital social não disponível na fonte")
+        return ResultadoCriterio("tamanho", 0, f"0: porte {e.porte}; capital social não disponível na fonte")
     faixa = f"{_brl(c['capital_minimo'])} a {_brl(c['capital_maximo'])}"
     if c["capital_minimo"] <= e.capital_social <= c["capital_maximo"]:
         return ResultadoCriterio("tamanho", c["pontos"], f"+{c['pontos']}: porte {e.porte} e capital {_brl(e.capital_social)} na faixa de {faixa}")
-    n = c["pontos_fora_da_faixa"]
-    return ResultadoCriterio("tamanho", n, f"+{n}: porte {e.porte}, mas capital {_brl(e.capital_social)} fora da faixa de {faixa}")
+    n = c["pontos_abaixo_do_piso"]
+    return ResultadoCriterio("tamanho", n, f"{'+' if n else ''}{n}: capital {_brl(e.capital_social)} abaixo da faixa de {faixa}")
+
+
+def _grande_demais(e: Empresa, c: dict) -> bool:
+    return e.capital_social is not None and e.capital_social > c["capital_maximo"]
 
 
 def _regiao(e: Empresa, c: dict) -> ResultadoCriterio:
@@ -60,6 +63,13 @@ def pontuar(e: Empresa, config: dict | None = None) -> Resultado:
     if e.situacao != exigida:
         situacao = e.situacao or "não disponível na fonte"
         motivo = ResultadoCriterio("situacao", 0, f"empresa não está ativa (situação: {situacao}); não qualifica, independentemente dos outros critérios")
+        return Resultado(e.cnpj, 0, False, corte, (motivo,))
+    tam = cfg["tamanho"]
+    if _grande_demais(e, tam):
+        motivo = ResultadoCriterio(
+            "tamanho", 0,
+            f"capital {_brl(e.capital_social)} acima de {_brl(tam['capital_maximo'])}: grande demais para o ICP; não qualifica, independentemente dos outros critérios",
+        )
         return Resultado(e.cnpj, 0, False, corte, (motivo,))
     criterios = (_atividade(e, cfg["atividade"]), _tamanho(e, cfg["tamanho"]), _regiao(e, cfg["regiao"]))
     nota = sum(r.pontos for r in criterios)

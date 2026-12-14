@@ -63,9 +63,15 @@ def test_seguros_fica_fora():
     assert pontos(pontuar(empresa(cnae_principal=Cnae("6511101"))))["atividade"] == 0
 
 
-def test_capital_fora_da_faixa_vale_15():
+def test_capital_acima_do_teto_trava():
     r = pontuar(empresa(capital_social=120_000_000_000))
-    assert pontos(r)["tamanho"] == 15 and r.nota == 85
+    assert r.nota == 0 and not r.qualificada
+    assert "grande demais" in r.criterios[0].motivo
+
+
+def test_capital_abaixo_do_piso_vale_zero():
+    r = pontuar(empresa(capital_social=100_000))
+    assert pontos(r)["tamanho"] == 0 and r.nota == 70 and r.qualificada
 
 
 def test_porte_pequeno_vale_zero():

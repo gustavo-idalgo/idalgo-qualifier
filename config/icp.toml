@@ -9,7 +9,8 @@ divisoes_software = ["62", "63"]
 
 [tamanho]
 pontos = 30
-pontos_fora_da_faixa = 15
+pontos_abaixo_do_piso = 0
+# capital acima do máximo: trava, não qualifica ("grande demais para o ICP")
 porte = "DEMAIS"
 capital_minimo = 500_000
 capital_maximo = 50_000_000
