@@ -1,0 +1,32 @@
+# Tarefas: idalgo-qualifier
+
+Status: **aprovado em 2026-12-14**. Design aprovado em 2026-12-14.
+
+Cada tarefa vira um commit (ou PR) e cita o que atende. Uma tarefa só começa quando a anterior estiver pronta. "Pronto" = os cenários Gherkin citados passam.
+
+## Etapa 1: base
+
+- [x] **T1. Esqueleto do projeto.** Ambiente com `uv`, pacote `mcp[cli]`, `httpx` e `pytest`; estrutura de pastas do design 2; `.gitignore` com `.env`; `.env.example`; README curto. Confirmar qual classe o SDK instalado usa (`MCPServer` ou `FastMCP`). Atende: design 1 e 2, R4.
+- [ ] **T2. Servidor mínimo conectado ao Claude Code.** Uma ferramenta de teste (`ping`) rodando por stdio, conectada com `claude mcp add` e chamada pelo assistente. Confirmar os comandos exatos. Atende: design 1.
+
+## Etapa 2: as três ferramentas
+
+- [ ] **T3. Modelo de dados.** Empresa, Criterio, ResultadoCriterio e Resultado. Atende: design 3, R2.
+- [ ] **T4. buscar_empresa.** Validação de CNPJ, chamada à BrasilAPI, mapeamento dos campos e os três tipos de erro, com testes usando respostas gravadas. Confirmar códigos de erro da fonte. Atende: F1 (3 cenários), design 4.
+- [ ] **T5. pontuar_icp.** Leitura de `config/icp.toml` (critérios, pesos, faixa de capital e corte 70) e cálculo da nota com motivo por critério. Atende: F2 (4 cenários), R3, R5, design 5.
+- [ ] **T6. Conta de teste e token do HubSpot.** O Idalgo cria a conta de teste e o token (passo dele, fora do código); o projeto cria as propriedades `cnpj`, `icp_nota` e `icp_motivos`. Atende: design 6, R4.
+- [ ] **T7. enviar_para_crm.** Não envia não qualificadas; busca por CNPJ; cria ou atualiza; devolve o link; erro de acesso sem expor o token. Testes com respostas gravadas. Atende: F3 (4 cenários), design 6.
+
+## Etapa 3: avaliação
+
+- [ ] **T8. Casos do eval.** O Idalgo escolhe cerca de 20 CNPJs reais (fintechs, bancos, outros setores, inativas) e diz para cada um se qualifica e por quê. Atende: A2.
+- [ ] **T9. Eval da pontuação e calibração.** `rodar_eval.py` compara o esperado com o obtido e testa cortes 60, 70 e 80 e a faixa de capital. Registrar a escolha e o motivo. Atende: A1, A2, R6.
+- [ ] **T10. Rodada completa com juiz.** Pedido completo no assistente para os 20 casos, juiz com a rubrica de 4 critérios e revisão humana de uma amostra. Resultado em `evals/resultados/`. Atende: A3 e o cenário "rodada completa do eval".
+
+## Etapa 4: publicação
+
+- [ ] **T11. Repositório público.** Revisar que não há token, dado pessoal nem nome de empresa onde trabalhou; README com como rodar e o resultado do eval; publicar no GitHub dele. Libera a tarefa T31 do portfólio.
+
+## Depois da v1
+- Pesquisa de sinais de compra com IA na web.
+- Outros CRMs.
