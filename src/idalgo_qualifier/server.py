@@ -5,7 +5,7 @@ from dataclasses import asdict
 from mcp.server import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
 
-from . import icp, receita
+from . import crm, icp, receita
 from .modelo import Cnae, Empresa
 
 mcp = MCPServer(
@@ -66,6 +66,23 @@ def pontuar_icp(empresa: dict) -> dict:
     Ao responder ao usuário, explique a nota usando esses motivos.
     """
     return asdict(icp.pontuar(_empresa_de_dict(empresa)))
+
+
+@mcp.tool()
+def enviar_para_crm(empresa: dict) -> dict:
+    """Envia uma empresa qualificada para o CRM (HubSpot), com a nota e os motivos do ICP.
+
+    Passe o objeto devolvido por buscar_empresa. A ferramenta recalcula a nota com pontuar_icp e
+    só envia se a empresa estiver qualificada; caso contrário, devolve um erro explicando o motivo.
+    Se o CNPJ já existe no CRM, atualiza o registro em vez de criar outro.
+    Devolve a ação (criada ou atualizada), o id e o link do registro.
+    """
+    e = _empresa_de_dict(empresa)
+    try:
+        with crm.cliente() as c:
+            return crm.enviar(e, icp.pontuar(e), c)
+    except crm.ErroCRM as err:
+        raise ToolError(f"[{err.tipo}] {err}") from err
 
 
 def main() -> None:

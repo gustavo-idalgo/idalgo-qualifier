@@ -10,6 +10,12 @@ Em construção.
 
 O arquivo `.mcp.json` registra o servidor para quem abrir o Claude Code nesta pasta (no primeiro uso, o Claude Code pede para aprovar). O caminho do Python é o do Windows; em Linux ou macOS, troque por `.venv/bin/python`.
 
+## Configurar o CRM
+
+1. Crie uma service key no HubSpot (Development > Keys > Service keys) com os escopos `crm.objects.companies.read`, `crm.objects.companies.write` e `crm.schemas.companies.write`.
+2. Copie `.env.example` para `.env` e cole o token em `HUBSPOT_TOKEN`.
+3. Crie as propriedades: `uv run python -m idalgo_qualifier.crm`.
+
 ## Rodar (em construção)
 
 ```bash

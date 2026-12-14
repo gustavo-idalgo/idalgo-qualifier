@@ -89,10 +89,9 @@ Cada critério devolve o motivo em texto. Exemplo: "+40: atividade principal 649
 
 - CRM: HubSpot, conta gratuita. Conferido na documentação em 2026-12-14: apps privados legados não podem mais ser criados (desde 26/10/2026); o caminho atual é uma **service key** (Development > Keys > Service keys), enviada no cabeçalho `Authorization: Bearer <token>`.
 - Escopos: `crm.objects.companies.read`, `crm.objects.companies.write` e `crm.schemas.companies.write` (para criar as propriedades).
-- A documentação atual usa rotas com versão (ex.: `/crm/objects/2026-09/companies`). **A confirmar na T7** se as rotas `/crm/v3/...` ainda funcionam; preferir as versionadas.
+- A documentação atual usa rotas com versão (ex.: `/crm/objects/2026-09/companies`). Confirmado na T6 e T7: as rotas `/crm/v3/...` funcionam com a service key (busca, criação, atualização e propriedades). O link do registro usa o `portalId` de `/account-info/v3/details`. As propriedades são criadas com `python -m idalgo_qualifier.crm`, que pode rodar mais de uma vez.
 - Propriedade própria `cnpj` na empresa, criada uma vez com `POST /crm/v3/properties/companies` e `hasUniqueValue: true`, para servir de chave contra duplicados. Mais duas propriedades: `icp_nota` (número) e `icp_motivos` (texto).
 - Fluxo: se não estiver qualificada, não envia (requisito). Se estiver: procura pelo `cnpj`; se achar, atualiza com `PATCH /crm/v3/objects/companies/{id}`; se não, cria com `POST /crm/v3/objects/companies` (`name` = razão social). Devolve o link do registro.
-- **A confirmar**: o caminho exato da busca (a documentação mostrou uma rota com data de versão) ou o uso de `idProperty=cnpj` na leitura.
 - Token em variável de ambiente (`HUBSPOT_TOKEN`), lido de um `.env` fora do Git (R4). Mensagens de erro nunca mostram o token.
 
 ## 7. Testes e evals
