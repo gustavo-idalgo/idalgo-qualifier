@@ -7,6 +7,12 @@ from mcp.client.stdio import StdioServerParameters
 from idalgo_qualifier.server import mcp
 
 
+@pytest.fixture(autouse=True)
+def log_temporario(tmp_path, monkeypatch):
+    import idalgo_qualifier.server as s
+    monkeypatch.setattr(s, "LOG", tmp_path / "chamadas.jsonl")
+
+
 @pytest.mark.anyio
 async def test_ping_em_processo():
     async with Client(mcp) as client:

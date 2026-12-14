@@ -1,6 +1,10 @@
 """Servidor MCP do idalgo-qualifier."""
 
+import json
+import os
 from dataclasses import asdict
+from datetime import datetime
+from pathlib import Path
 
 from mcp.server import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
@@ -15,6 +19,19 @@ mcp = MCPServer(
         "pelo CNPJ, pontuar_icp para a nota e enviar_para_crm só para as qualificadas."
     ),
 )
+
+
+LOG = Path(os.environ.get("IDALGO_LOG", Path(__file__).resolve().parents[2] / "evals" / "chamadas.jsonl"))
+
+
+def _registrar(ferramenta: str, cnpj: str, resultado: str) -> None:
+    """Guarda cada chamada (hora, ferramenta, CNPJ, resultado) para o juiz conferir a ordem (A3)."""
+    try:
+        with LOG.open("a", encoding="utf-8") as f:
+            f.write(json.dumps({"hora": datetime.now().isoformat(timespec="seconds"), "ferramenta": ferramenta,
+                                "cnpj": cnpj, "resultado": resultado}, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
 
 
 @mcp.tool()
@@ -33,9 +50,12 @@ def buscar_empresa(cnpj: str) -> dict:
     Erros: CNPJ inválido (nada é consultado), não encontrado, ou fonte indisponível (tente de novo).
     """
     try:
-        return asdict(receita.buscar_empresa(cnpj))
+        dados = asdict(receita.buscar_empresa(cnpj))
     except receita.ErroBusca as e:
+        _registrar("buscar_empresa", receita.limpar_cnpj(cnpj), f"erro:{e.tipo}")
         raise ToolError(f"[{e.tipo}] {e}") from e
+    _registrar("buscar_empresa", dados["cnpj"], "ok")
+    return dados
 
 
 def _empresa_de_dict(d: dict) -> Empresa:
@@ -65,7 +85,9 @@ def pontuar_icp(empresa: dict) -> dict:
     Devolve nota, qualificada (true ou false), o corte usado e os critérios com pontos e motivo.
     Ao responder ao usuário, explique a nota usando esses motivos.
     """
-    return asdict(icp.pontuar(_empresa_de_dict(empresa)))
+    r = icp.pontuar(_empresa_de_dict(empresa))
+    _registrar("pontuar_icp", r.cnpj, f"nota {r.nota}, {'qualificada' if r.qualificada else 'nao qualificada'}")
+    return asdict(r)
 
 
 @mcp.tool()
@@ -80,9 +102,12 @@ def enviar_para_crm(empresa: dict) -> dict:
     e = _empresa_de_dict(empresa)
     try:
         with crm.cliente() as c:
-            return crm.enviar(e, icp.pontuar(e), c)
+            r = crm.enviar(e, icp.pontuar(e), c)
     except crm.ErroCRM as err:
+        _registrar("enviar_para_crm", e.cnpj, f"erro:{err.tipo}")
         raise ToolError(f"[{err.tipo}] {err}") from err
+    _registrar("enviar_para_crm", e.cnpj, r["acao"])
+    return r
 
 
 def main() -> None:
