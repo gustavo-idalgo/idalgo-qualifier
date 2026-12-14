@@ -14,7 +14,7 @@ Cada tarefa vira um commit (ou PR) e cita o que atende. Uma tarefa só começa q
 - [x] **T3. Modelo de dados.** Empresa, Criterio, ResultadoCriterio e Resultado. Atende: design 3, R2.
 - [x] **T4. buscar_empresa.** Validação de CNPJ, chamada à BrasilAPI, mapeamento dos campos e os três tipos de erro, com testes usando respostas gravadas. Confirmar códigos de erro da fonte. Atende: F1 (3 cenários), design 4.
 - [x] **T5. pontuar_icp.** Leitura de `config/icp.toml` (critérios, pesos, faixa de capital e corte 70) e cálculo da nota com motivo por critério. Atende: F2 (4 cenários), R3, R5, design 5.
-- [ ] **T6. Conta de teste e token do HubSpot.** O Idalgo cria a conta de teste e o token (passo dele, fora do código); o projeto cria as propriedades `cnpj`, `icp_nota` e `icp_motivos`. Atende: design 6, R4.
+- [ ] **T6. Conta de teste e token do HubSpot.** O Idalgo cria a conta gratuita e a service key com os 3 escopos, e cola o token no `.env` (passo dele, fora do código); o projeto cria as propriedades `cnpj`, `icp_nota` e `icp_motivos`. Atende: design 6, R4.
 - [ ] **T7. enviar_para_crm.** Não envia não qualificadas; busca por CNPJ; cria ou atualiza; devolve o link; erro de acesso sem expor o token. Testes com respostas gravadas. Atende: F3 (4 cenários), design 6.
 
 ## Etapa 3: avaliação
