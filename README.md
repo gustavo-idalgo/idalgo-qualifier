@@ -63,6 +63,5 @@ Para enviar ao HubSpot:
 ## Próximos passos
 
 - Fila que retoma de onde parou e painel com taxa de erro, para volumes maiores.
-
 - Pesquisa com IA na web para reconhecer fintechs que aparecem na Receita só como software.
 - Outros CRMs além do HubSpot.
