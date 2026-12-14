@@ -1,0 +1,20 @@
+{
+  "cnpj": "00000000000191",
+  "razao_social": "BANCO DO BRASIL SA",
+  "cnae_fiscal": 6422100,
+  "cnae_fiscal_descricao": "Bancos múltiplos, com carteira comercial",
+  "cnaes_secundarios": [
+    {
+      "codigo": 6499999,
+      "descricao": "Outras atividades de serviços financeiros não especificadas anteriormente"
+    }
+  ],
+  "porte": "DEMAIS",
+  "codigo_porte": 5,
+  "capital_social": 120000000000,
+  "municipio": "BRASILIA",
+  "uf": "DF",
+  "data_inicio_atividade": "1966-08-01",
+  "situacao_cadastral": 2,
+  "descricao_situacao_cadastral": "ATIVA"
+}

@@ -27,3 +27,11 @@ async def test_ping_por_stdio():
 @pytest.fixture
 def anyio_backend():
     return "asyncio"
+
+
+@pytest.mark.anyio
+async def test_buscar_empresa_cnpj_invalido_vira_erro_da_ferramenta():
+    async with Client(mcp) as client:
+        result = await client.call_tool("buscar_empresa", {"cnpj": "123"})
+    assert result.is_error
+    assert "cnpj_invalido" in result.content[0].text

@@ -55,7 +55,7 @@ Campos ausentes na fonte ficam vazios e nunca são preenchidos com chute (R2).
 | situacao | `descricao_situacao_cadastral` | "ATIVA" |
 
 - Antes de consultar, valida o CNPJ (14 dígitos e dígitos verificadores).
-- Erros: CNPJ inválido (sem consulta); não encontrado (resposta 404); fonte indisponível (erro de rede, tempo esgotado ou 5xx). **A confirmar**: códigos de erro e limite de uso da BrasilAPI, porque a página de documentação não carregou na pesquisa.
+- Erros: CNPJ inválido (sem consulta); não encontrado (resposta 404); fonte indisponível (erro de rede, tempo esgotado ou 5xx). Confirmado na T4: CNPJ não encontrado volta 404 com `type: "not_found"`. Limite de uso da BrasilAPI: ainda não documentado aqui. Respostas gravadas em `tests/respostas/` guardam só os campos do modelo, sem sócios, e-mail ou telefone (R1).
 
 ## 5. F2. pontuar_icp
 
