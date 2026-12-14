@@ -7,7 +7,7 @@ Cada tarefa vira um commit (ou PR) e cita o que atende. Uma tarefa só começa q
 ## Etapa 1: base
 
 - [x] **T1. Esqueleto do projeto.** Ambiente com `uv`, pacote `mcp[cli]`, `httpx` e `pytest`; estrutura de pastas do design 2; `.gitignore` com `.env`; `.env.example`; README curto. Confirmar qual classe o SDK instalado usa (`MCPServer` ou `FastMCP`). Atende: design 1 e 2, R4.
-- [ ] **T2. Servidor mínimo conectado ao Claude Code.** Uma ferramenta de teste (`ping`) rodando por stdio, conectada com `claude mcp add` e chamada pelo assistente. Confirmar os comandos exatos. Atende: design 1.
+- [x] **T2. Servidor mínimo conectado ao Claude Code.** Uma ferramenta de teste (`ping`) rodando por stdio, conectada com `claude mcp add` e chamada pelo assistente. Confirmar os comandos exatos. Atende: design 1. Feito: a conexão fica em `.mcp.json` (escopo do projeto), porque o comando `claude` não está no terminal; testado por stdio com um cliente MCP. Falta o Idalgo aprovar o servidor ao abrir o Claude Code nesta pasta.
 
 ## Etapa 2: as três ferramentas
 

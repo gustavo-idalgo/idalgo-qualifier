@@ -7,7 +7,7 @@ Status: **aprovado em 2026-12-14**; pendentes só os itens "a confirmar", que se
 - Python 3.11 ou mais novo (exigência do SDK de MCP).
 - SDK oficial de MCP para Python, pacote `mcp` (instalação: `uv add "mcp[cli]"`). Confirmado na T1 (mcp 2.3.0): a classe é `MCPServer` (`from mcp.server import MCPServer`), com o decorador `@mcp.tool()`. `FastMCP` era o nome na versão 1.
 - `uv` para ambiente e dependências; `httpx` para chamadas HTTP; `pytest` para testes.
-- Transporte: stdio (o assistente roda o servidor na própria máquina). **A confirmar** o comando exato no guia "Running your server" do SDK e o comando `claude mcp add` na documentação do Claude Code.
+- Transporte: stdio (o assistente roda o servidor na própria máquina). Confirmado na T2: `mcp.run()` usa stdio por padrão; a conexão com o Claude Code fica em `.mcp.json` na raiz, apontando para `.venv/Scripts/python.exe -m idalgo_qualifier.server` (caminho do Windows).
 
 ## 2. Estrutura
 

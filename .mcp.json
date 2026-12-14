@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "idalgo-qualifier": {
+      "command": ".venv/Scripts/python.exe",
+      "args": ["-m", "idalgo_qualifier.server"]
+    }
+  }
+}
