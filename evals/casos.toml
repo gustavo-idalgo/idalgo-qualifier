@@ -1,11 +1,138 @@
-# Casos do eval (T8). Preenchido pelo Idalgo: cerca de 20 empresas reais.
-# Para cada uma: o CNPJ, se você acha que ela deveria qualificar para o ICP e por quê.
-# Misture: fintechs B2B do Sudeste, bancos grandes, empresas de software sem atividade financeira,
-# empresas de outros setores, empresas fora do Sudeste e pelo menos uma inativa.
-# Não use clientes de empresas onde você trabalhou.
-#
-# Exemplo (apague e troque pelos seus):
-# [[caso]]
-# cnpj = "00.000.000/0001-91"
-# esperado = false
-# motivo = "Banco muito grande e fora do Sudeste; não é cliente de uma startup de GTM."
+# Casos do eval (T8). "esperado" = julgamento do Idalgo em 2026-12-14:
+# só as fintechs B2B menores (Transfeera, Kobana, Efí, Husky) são bons clientes para uma startup de GTM.
+# CNPJs conferidos na BrasilAPI; vieram do site de cada empresa ou de consulta conferida pela razão social.
+
+[[caso]]
+cnpj = "18236120000158"
+nome = "Nubank"
+esperado = false
+
+[[caso]]
+cnpj = "16501555000157"
+nome = "Stone"
+esperado = false
+
+[[caso]]
+cnpj = "08561701000101"
+nome = "PagSeguro"
+esperado = false
+
+[[caso]]
+cnpj = "37880206000163"
+nome = "Cora (financeira)"
+esperado = false
+
+[[caso]]
+cnpj = "34052649000178"
+nome = "Cora Tecnologia"
+esperado = false
+
+[[caso]]
+cnpj = "20855875000182"
+nome = "Neon"
+esperado = false
+
+[[caso]]
+cnpj = "15111975000164"
+nome = "iugu"
+esperado = false
+
+[[caso]]
+cnpj = "19540550000121"
+nome = "Asaas"
+esperado = false
+
+[[caso]]
+cnpj = "17770708000124"
+nome = "Creditas"
+esperado = false
+
+[[caso]]
+cnpj = "00416968000101"
+nome = "Banco Inter"
+esperado = false
+
+[[caso]]
+cnpj = "60701190000104"
+nome = "Itaú Unibanco"
+esperado = false
+
+[[caso]]
+cnpj = "60746948000112"
+nome = "Bradesco"
+esperado = false
+
+[[caso]]
+cnpj = "00000000000191"
+nome = "Banco do Brasil"
+esperado = false
+
+[[caso]]
+cnpj = "07237373000120"
+nome = "Banco do Nordeste"
+esperado = false
+
+[[caso]]
+cnpj = "53113791000122"
+nome = "TOTVS"
+esperado = false
+
+[[caso]]
+cnpj = "47960950000121"
+nome = "Magazine Luiza"
+esperado = false
+
+[[caso]]
+cnpj = "07526557000100"
+nome = "Ambev"
+esperado = false
+
+[[caso]]
+cnpj = "71673990000177"
+nome = "Natura"
+esperado = false
+
+[[caso]]
+cnpj = "27084098000169"
+nome = "Transfeera"
+esperado = true
+
+[[caso]]
+cnpj = "05813794000126"
+nome = "Kobana"
+esperado = true
+
+[[caso]]
+cnpj = "09089356000118"
+nome = "Efí"
+esperado = true
+
+[[caso]]
+cnpj = "35486142000195"
+nome = "Husky"
+esperado = true
+
+[[caso]]
+cnpj = "13935893000109"
+nome = "Celcoin"
+esperado = false
+
+[[caso]]
+cnpj = "32402502000135"
+nome = "QI Tech"
+esperado = false
+
+[[caso]]
+cnpj = "53720128000196"
+nome = "Conta Simples (SCD)"
+esperado = false
+
+[[caso]]
+cnpj = "32223020000118"
+nome = "Flash"
+esperado = false
+
+[[caso]]
+cnpj = "33449007000144"
+nome = "Caju"
+esperado = false

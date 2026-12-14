@@ -1,0 +1,1314 @@
+{
+ "18236120000158": {
+  "cnpj": "18236120000158",
+  "razao_social": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+  "cnae_principal": {
+   "codigo": "6619399",
+   "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "5913800",
+    "descricao": "Distribuição cinematográfica, de vídeo e de programas de televisão"
+   },
+   {
+    "codigo": "6204000",
+    "descricao": "Consultoria em tecnologia da informação"
+   },
+   {
+    "codigo": "6209100",
+    "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+   },
+   {
+    "codigo": "6461100",
+    "descricao": "Holdings de instituições financeiras"
+   },
+   {
+    "codigo": "6462000",
+    "descricao": "Holdings de instituições não-financeiras"
+   },
+   {
+    "codigo": "7319002",
+    "descricao": "Promoção de vendas"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "8291100",
+    "descricao": "Atividades de cobranças e informações cadastrais"
+   },
+   {
+    "codigo": "8299702",
+    "descricao": "Emissão de vales-alimentação, vales-transporte e similares"
+   },
+   {
+    "codigo": "8299799",
+    "descricao": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 10872130000.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2013-06-04",
+  "situacao": "ATIVA"
+ },
+ "16501555000157": {
+  "cnpj": "16501555000157",
+  "razao_social": "STONE INSTITUICAO DE PAGAMENTO S.A",
+  "cnae_principal": {
+   "codigo": "6619399",
+   "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6202300",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+   },
+   {
+    "codigo": "6311900",
+    "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
+   },
+   {
+    "codigo": "6319400",
+    "descricao": "Portais, provedores de conteúdo e outros serviços de informação na internet"
+   },
+   {
+    "codigo": "6499999",
+    "descricao": "Outras atividades de serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "6619302",
+    "descricao": "Correspondentes de instituições financeiras"
+   },
+   {
+    "codigo": "6619305",
+    "descricao": "Operadoras de cartões de débito"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "8299702",
+    "descricao": "Emissão de vales-alimentação, vales-transporte e similares"
+   },
+   {
+    "codigo": "8299799",
+    "descricao": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 1389445200.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2012-06-22",
+  "situacao": "ATIVA"
+ },
+ "08561701000101": {
+  "cnpj": "08561701000101",
+  "razao_social": "PAGSEGURO INTERNET INSTITUICAO DE PAGAMENTO S.A.",
+  "cnae_principal": {
+   "codigo": "6619399",
+   "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6203100",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+   },
+   {
+    "codigo": "6424703",
+    "descricao": "Cooperativas de crédito mútuo"
+   },
+   {
+    "codigo": "6462000",
+    "descricao": "Holdings de instituições não-financeiras"
+   },
+   {
+    "codigo": "6463800",
+    "descricao": "Outras sociedades de participação, exceto holdings"
+   },
+   {
+    "codigo": "6619302",
+    "descricao": "Correspondentes de instituições financeiras"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "8211300",
+    "descricao": "Serviços combinados de escritório e apoio administrativo"
+   },
+   {
+    "codigo": "8291100",
+    "descricao": "Atividades de cobranças e informações cadastrais"
+   },
+   {
+    "codigo": "8299702",
+    "descricao": "Emissão de vales-alimentação, vales-transporte e similares"
+   },
+   {
+    "codigo": "8299799",
+    "descricao": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 5473662500.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2006-12-20",
+  "situacao": "ATIVA"
+ },
+ "37880206000163": {
+  "cnpj": "37880206000163",
+  "razao_social": "CORA SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
+  "cnae_principal": {
+   "codigo": "6436100",
+   "descricao": "Sociedades de crédito, financiamento e investimento - financeiras"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6619399",
+    "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 324007740.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2020-07-28",
+  "situacao": "ATIVA"
+ },
+ "34052649000178": {
+  "cnpj": "34052649000178",
+  "razao_social": "CORA TECNOLOGIA LTDA",
+  "cnae_principal": {
+   "codigo": "6202300",
+   "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6201501",
+    "descricao": "Desenvolvimento de programas de computador sob encomenda"
+   },
+   {
+    "codigo": "6203100",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+   },
+   {
+    "codigo": "6204000",
+    "descricao": "Consultoria em tecnologia da informação"
+   },
+   {
+    "codigo": "6209100",
+    "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+   },
+   {
+    "codigo": "6311900",
+    "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
+   },
+   {
+    "codigo": "6462000",
+    "descricao": "Holdings de instituições não-financeiras"
+   },
+   {
+    "codigo": "7020400",
+    "descricao": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica"
+   },
+   {
+    "codigo": "8599604",
+    "descricao": "Treinamento em desenvolvimento profissional e gerencial"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 729778300.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2019-06-27",
+  "situacao": "ATIVA"
+ },
+ "20855875000182": {
+  "cnpj": "20855875000182",
+  "razao_social": "NEON PAGAMENTOS SA INSTITUICAO DE PAGAMENTO",
+  "cnae_principal": {
+   "codigo": "6202300",
+   "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6201501",
+    "descricao": "Desenvolvimento de programas de computador sob encomenda"
+   },
+   {
+    "codigo": "6619302",
+    "descricao": "Correspondentes de instituições financeiras"
+   },
+   {
+    "codigo": "6619305",
+    "descricao": "Operadoras de cartões de débito"
+   },
+   {
+    "codigo": "6619399",
+    "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 3457166800.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2014-08-15",
+  "situacao": "ATIVA"
+ },
+ "15111975000164": {
+  "cnpj": "15111975000164",
+  "razao_social": "IUGU INSTITUICAO DE PAGAMENTO S.A.",
+  "cnae_principal": {
+   "codigo": "6203100",
+   "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6201501",
+    "descricao": "Desenvolvimento de programas de computador sob encomenda"
+   },
+   {
+    "codigo": "6209100",
+    "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+   },
+   {
+    "codigo": "6463800",
+    "descricao": "Outras sociedades de participação, exceto holdings"
+   },
+   {
+    "codigo": "6619399",
+    "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 219456220.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2012-01-30",
+  "situacao": "ATIVA"
+ },
+ "19540550000121": {
+  "cnpj": "19540550000121",
+  "razao_social": "ASAAS GESTAO FINANCEIRA INSTITUICAO DE PAGAMENTO S.A.",
+  "cnae_principal": {
+   "codigo": "6619399",
+   "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6202300",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+   },
+   {
+    "codigo": "6203100",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+   },
+   {
+    "codigo": "6462000",
+    "descricao": "Holdings de instituições não-financeiras"
+   },
+   {
+    "codigo": "6613400",
+    "descricao": "Administração de cartões de crédito"
+   },
+   {
+    "codigo": "8299799",
+    "descricao": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 409168930.0,
+  "municipio": "JOINVILLE",
+  "uf": "SC",
+  "data_abertura": "2014-01-17",
+  "situacao": "ATIVA"
+ },
+ "17770708000124": {
+  "cnpj": "17770708000124",
+  "razao_social": "CREDITAS SOLUCOES LTDA",
+  "cnae_principal": {
+   "codigo": "7490104",
+   "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6201501",
+    "descricao": "Desenvolvimento de programas de computador sob encomenda"
+   },
+   {
+    "codigo": "6202300",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+   },
+   {
+    "codigo": "6203100",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+   },
+   {
+    "codigo": "6204000",
+    "descricao": "Consultoria em tecnologia da informação"
+   },
+   {
+    "codigo": "6209100",
+    "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+   },
+   {
+    "codigo": "6311900",
+    "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
+   },
+   {
+    "codigo": "6319400",
+    "descricao": "Portais, provedores de conteúdo e outros serviços de informação na internet"
+   },
+   {
+    "codigo": "6399200",
+    "descricao": "Outras atividades de prestação de serviços de informação não especificadas anteriormente"
+   },
+   {
+    "codigo": "6462000",
+    "descricao": "Holdings de instituições não-financeiras"
+   },
+   {
+    "codigo": "6613400",
+    "descricao": "Administração de cartões de crédito"
+   },
+   {
+    "codigo": "6619302",
+    "descricao": "Correspondentes de instituições financeiras"
+   },
+   {
+    "codigo": "6619399",
+    "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "7020400",
+    "descricao": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica"
+   },
+   {
+    "codigo": "7319004",
+    "descricao": "Consultoria em publicidade"
+   },
+   {
+    "codigo": "8291100",
+    "descricao": "Atividades de cobranças e informações cadastrais"
+   },
+   {
+    "codigo": "8299702",
+    "descricao": "Emissão de vales-alimentação, vales-transporte e similares"
+   },
+   {
+    "codigo": "8599604",
+    "descricao": "Treinamento em desenvolvimento profissional e gerencial"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 4616490500.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2013-01-24",
+  "situacao": "ATIVA"
+ },
+ "00416968000101": {
+  "cnpj": "00416968000101",
+  "razao_social": "BANCO INTER S.A",
+  "cnae_principal": {
+   "codigo": "6422100",
+   "descricao": "Bancos múltiplos, com carteira comercial"
+  },
+  "cnaes_secundarios": [],
+  "porte": "DEMAIS",
+  "capital_social": 7653218300.0,
+  "municipio": "BELO HORIZONTE",
+  "uf": "MG",
+  "data_abertura": "1995-02-01",
+  "situacao": "ATIVA"
+ },
+ "60701190000104": {
+  "cnpj": "60701190000104",
+  "razao_social": "ITAU UNIBANCO S.A.",
+  "cnae_principal": {
+   "codigo": "6421200",
+   "descricao": "Bancos comerciais"
+  },
+  "cnaes_secundarios": [],
+  "porte": "DEMAIS",
+  "capital_social": 76200000000.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "1944-08-22",
+  "situacao": "ATIVA"
+ },
+ "60746948000112": {
+  "cnpj": "60746948000112",
+  "razao_social": "BANCO BRADESCO S.A.",
+  "cnae_principal": {
+   "codigo": "6422100",
+   "descricao": "Bancos múltiplos, com carteira comercial"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "8211300",
+    "descricao": "Serviços combinados de escritório e apoio administrativo"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 93770000000.0,
+  "municipio": "OSASCO",
+  "uf": "SP",
+  "data_abertura": "1943-03-02",
+  "situacao": "ATIVA"
+ },
+ "00000000000191": {
+  "cnpj": "00000000000191",
+  "razao_social": "BANCO DO BRASIL SA",
+  "cnae_principal": {
+   "codigo": "6422100",
+   "descricao": "Bancos múltiplos, com carteira comercial"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6499999",
+    "descricao": "Outras atividades de serviços financeiros não especificadas anteriormente"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 120000000000.0,
+  "municipio": "BRASILIA",
+  "uf": "DF",
+  "data_abertura": "1966-08-01",
+  "situacao": "ATIVA"
+ },
+ "07237373000120": {
+  "cnpj": "07237373000120",
+  "razao_social": "BANCO DO NORDESTE DO BRASIL SA",
+  "cnae_principal": {
+   "codigo": "6422100",
+   "descricao": "Bancos múltiplos, com carteira comercial"
+  },
+  "cnaes_secundarios": [],
+  "porte": "DEMAIS",
+  "capital_social": 15139032000.0,
+  "municipio": "FORTALEZA",
+  "uf": "CE",
+  "data_abertura": "1966-09-29",
+  "situacao": "ATIVA"
+ },
+ "53113791000122": {
+  "cnpj": "53113791000122",
+  "razao_social": "TOTVS S.A.",
+  "cnae_principal": {
+   "codigo": "6201501",
+   "descricao": "Desenvolvimento de programas de computador sob encomenda"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6202300",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+   },
+   {
+    "codigo": "6204000",
+    "descricao": "Consultoria em tecnologia da informação"
+   },
+   {
+    "codigo": "6209100",
+    "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+   },
+   {
+    "codigo": "6311900",
+    "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
+   },
+   {
+    "codigo": "6319400",
+    "descricao": "Portais, provedores de conteúdo e outros serviços de informação na internet"
+   },
+   {
+    "codigo": "7020400",
+    "descricao": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica"
+   },
+   {
+    "codigo": "7830200",
+    "descricao": "Fornecimento e gestão de recursos humanos para terceiros"
+   },
+   {
+    "codigo": "8230001",
+    "descricao": "Serviços de organização de feiras, congressos, exposições e festas"
+   },
+   {
+    "codigo": "8599603",
+    "descricao": "Treinamento em informática"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 2962584600.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "1983-12-13",
+  "situacao": "ATIVA"
+ },
+ "47960950000121": {
+  "cnpj": "47960950000121",
+  "razao_social": "MAGAZINE LUIZA S/A",
+  "cnae_principal": {
+   "codigo": "4713004",
+   "descricao": "Lojas de departamentos ou magazines, exceto lojas francas (Duty free)"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "3329501",
+    "descricao": "Serviços de montagem de móveis de qualquer material"
+   },
+   {
+    "codigo": "4623109",
+    "descricao": "Comércio atacadista de alimentos para animais"
+   },
+   {
+    "codigo": "4635401",
+    "descricao": "Comércio atacadista de água mineral"
+   },
+   {
+    "codigo": "4635402",
+    "descricao": "Comércio atacadista de cerveja, chope e refrigerante"
+   },
+   {
+    "codigo": "4635499",
+    "descricao": "Comércio atacadista de bebidas não especificadas anteriormente"
+   },
+   {
+    "codigo": "4646001",
+    "descricao": "Comércio atacadista de cosméticos e produtos de perfumaria"
+   },
+   {
+    "codigo": "4646002",
+    "descricao": "Comércio atacadista de produtos de higiene pessoal"
+   },
+   {
+    "codigo": "4649408",
+    "descricao": "Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar"
+   },
+   {
+    "codigo": "4691500",
+    "descricao": "Comércio atacadista de mercadorias em geral, com predominância de produtos alimentícios"
+   },
+   {
+    "codigo": "4693100",
+    "descricao": "Comércio atacadista de mercadorias em geral, sem predominância de alimentos ou de insumos agropecuários"
+   },
+   {
+    "codigo": "4711302",
+    "descricao": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - supermercados"
+   },
+   {
+    "codigo": "4723700",
+    "descricao": "Comércio varejista de bebidas"
+   },
+   {
+    "codigo": "4729699",
+    "descricao": "Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente"
+   },
+   {
+    "codigo": "4753900",
+    "descricao": "Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo"
+   },
+   {
+    "codigo": "4771701",
+    "descricao": "Comércio varejista de produtos farmacêuticos, sem manipulação de fórmulas"
+   },
+   {
+    "codigo": "4771704",
+    "descricao": "Comércio varejista de medicamentos veterinários"
+   },
+   {
+    "codigo": "4772500",
+    "descricao": "Comércio varejista de cosméticos, produtos de perfumaria e de higiene pessoal"
+   },
+   {
+    "codigo": "4774100",
+    "descricao": "Comércio varejista de artigos de óptica"
+   },
+   {
+    "codigo": "4789099",
+    "descricao": "Comércio varejista de outros produtos não especificados anteriormente"
+   },
+   {
+    "codigo": "5211799",
+    "descricao": "Depósitos de mercadorias para terceiros, exceto armazéns gerais e guarda-móveis"
+   },
+   {
+    "codigo": "6202300",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+   },
+   {
+    "codigo": "6203100",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+   },
+   {
+    "codigo": "6311900",
+    "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
+   },
+   {
+    "codigo": "6319400",
+    "descricao": "Portais, provedores de conteúdo e outros serviços de informação na internet"
+   },
+   {
+    "codigo": "6619302",
+    "descricao": "Correspondentes de instituições financeiras"
+   },
+   {
+    "codigo": "7311400",
+    "descricao": "Agências de publicidade"
+   },
+   {
+    "codigo": "7312200",
+    "descricao": "Agenciamento de espaços para publicidade, exceto em veículos de comunicação"
+   },
+   {
+    "codigo": "7319002",
+    "descricao": "Promoção de vendas"
+   },
+   {
+    "codigo": "7319004",
+    "descricao": "Consultoria em publicidade"
+   },
+   {
+    "codigo": "7319099",
+    "descricao": "Outras atividades de publicidade não especificadas anteriormente"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "7729202",
+    "descricao": "Aluguel de móveis, utensílios e aparelhos de uso doméstico e pessoal; instrumentos musicais"
+   },
+   {
+    "codigo": "7911200",
+    "descricao": "Agências de viagens"
+   },
+   {
+    "codigo": "7912100",
+    "descricao": "Operadores turísticos"
+   },
+   {
+    "codigo": "7990200",
+    "descricao": "Serviços de reservas e outros serviços de turismo não especificados anteriormente"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 14202162000.0,
+  "municipio": "FRANCA",
+  "uf": "SP",
+  "data_abertura": "1966-10-24",
+  "situacao": "ATIVA"
+ },
+ "07526557000100": {
+  "cnpj": "07526557000100",
+  "razao_social": "AMBEV S.A.",
+  "cnae_principal": {
+   "codigo": "1113502",
+   "descricao": "Fabricação de cervejas e chopes"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "0111399",
+    "descricao": "Cultivo de outros cereais não especificados anteriormente"
+   },
+   {
+    "codigo": "0141501",
+    "descricao": "Produção de sementes certificadas, exceto de forrageiras para pasto"
+   },
+   {
+    "codigo": "0141502",
+    "descricao": "Produção de sementes certificadas de forrageiras para formação de pasto"
+   },
+   {
+    "codigo": "1064300",
+    "descricao": "Fabricação de farinha de milho e derivados, exceto óleos de milho"
+   },
+   {
+    "codigo": "1099604",
+    "descricao": "Fabricação de gelo comum"
+   },
+   {
+    "codigo": "1099699",
+    "descricao": "Fabricação de outros produtos alimentícios não especificados anteriormente"
+   },
+   {
+    "codigo": "1122401",
+    "descricao": "Fabricação de refrigerantes"
+   },
+   {
+    "codigo": "1731100",
+    "descricao": "Fabricação de embalagens de papel"
+   },
+   {
+    "codigo": "1813001",
+    "descricao": "Impressão de material para uso publicitário"
+   },
+   {
+    "codigo": "1813099",
+    "descricao": "Impressão de material para outros usos"
+   },
+   {
+    "codigo": "2014200",
+    "descricao": "Fabricação de gases industriais"
+   },
+   {
+    "codigo": "2222600",
+    "descricao": "Fabricação de embalagens de material plástico"
+   },
+   {
+    "codigo": "2312500",
+    "descricao": "Fabricação de embalagens de vidro"
+   },
+   {
+    "codigo": "2591800",
+    "descricao": "Fabricação de embalagens metálicas"
+   },
+   {
+    "codigo": "4623199",
+    "descricao": "Comércio atacadista de matérias-primas agrícolas não especificadas anteriormente"
+   },
+   {
+    "codigo": "4635402",
+    "descricao": "Comércio atacadista de cerveja, chope e refrigerante"
+   },
+   {
+    "codigo": "4637199",
+    "descricao": "Comércio atacadista especializado em outros produtos alimentícios não especificados anteriormente"
+   },
+   {
+    "codigo": "4646001",
+    "descricao": "Comércio atacadista de cosméticos e produtos de perfumaria"
+   },
+   {
+    "codigo": "4646002",
+    "descricao": "Comércio atacadista de produtos de higiene pessoal"
+   },
+   {
+    "codigo": "4649408",
+    "descricao": "Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar"
+   },
+   {
+    "codigo": "4686902",
+    "descricao": "Comércio atacadista de embalagens"
+   },
+   {
+    "codigo": "4692300",
+    "descricao": "Comércio atacadista de mercadorias em geral, com predominância de insumos agropecuários"
+   },
+   {
+    "codigo": "6203100",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+   },
+   {
+    "codigo": "6319400",
+    "descricao": "Portais, provedores de conteúdo e outros serviços de informação na internet"
+   },
+   {
+    "codigo": "7020400",
+    "descricao": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica"
+   },
+   {
+    "codigo": "7311400",
+    "descricao": "Agências de publicidade"
+   },
+   {
+    "codigo": "7312200",
+    "descricao": "Agenciamento de espaços para publicidade, exceto em veículos de comunicação"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "7740300",
+    "descricao": "Gestão de ativos intangíveis não-financeiros"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 58308215000.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2005-07-19",
+  "situacao": "ATIVA"
+ },
+ "71673990000177": {
+  "cnpj": "71673990000177",
+  "razao_social": "NATURA COSMETICOS S/A",
+  "cnae_principal": {
+   "codigo": "4646001",
+   "descricao": "Comércio atacadista de cosméticos e produtos de perfumaria"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "4637199",
+    "descricao": "Comércio atacadista especializado em outros produtos alimentícios não especificados anteriormente"
+   },
+   {
+    "codigo": "4642701",
+    "descricao": "Comércio atacadista de artigos do vestuário e acessórios, exceto profissionais e de segurança"
+   },
+   {
+    "codigo": "4644301",
+    "descricao": "Comércio atacadista de medicamentos e drogas de uso humano"
+   },
+   {
+    "codigo": "4646002",
+    "descricao": "Comércio atacadista de produtos de higiene pessoal"
+   },
+   {
+    "codigo": "4647802",
+    "descricao": "Comércio atacadista de livros, jornais e outras publicações"
+   },
+   {
+    "codigo": "4649404",
+    "descricao": "Comércio atacadista de móveis e artigos de colchoaria"
+   },
+   {
+    "codigo": "4649408",
+    "descricao": "Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar"
+   },
+   {
+    "codigo": "4649410",
+    "descricao": "Comércio atacadista de jóias, relógios e bijuterias, inclusive pedras preciosas e semipreciosas lapidadas"
+   },
+   {
+    "codigo": "4649499",
+    "descricao": "Comércio atacadista de outros equipamentos e artigos de uso pessoal e doméstico não especificados anteriormente"
+   },
+   {
+    "codigo": "4651601",
+    "descricao": "Comércio atacadista de equipamentos de informática"
+   },
+   {
+    "codigo": "4753900",
+    "descricao": "Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo"
+   },
+   {
+    "codigo": "4762800",
+    "descricao": "Comércio varejista de discos, CDs, DVDs e fitas"
+   },
+   {
+    "codigo": "4763601",
+    "descricao": "Comércio varejista de brinquedos e artigos recreativos"
+   },
+   {
+    "codigo": "4781400",
+    "descricao": "Comércio varejista de artigos do vestuário e acessórios"
+   },
+   {
+    "codigo": "5250804",
+    "descricao": "Organização logística do transporte de carga"
+   },
+   {
+    "codigo": "6462000",
+    "descricao": "Holdings de instituições não-financeiras"
+   },
+   {
+    "codigo": "6463800",
+    "descricao": "Outras sociedades de participação, exceto holdings"
+   },
+   {
+    "codigo": "6619302",
+    "descricao": "Correspondentes de instituições financeiras"
+   },
+   {
+    "codigo": "7020400",
+    "descricao": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica"
+   },
+   {
+    "codigo": "7320300",
+    "descricao": "Pesquisas de mercado e de opinião pública"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "8299799",
+    "descricao": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente"
+   },
+   {
+    "codigo": "9602502",
+    "descricao": "Atividades de estética e outros serviços de cuidados com a beleza"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 6000000000.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "1993-06-08",
+  "situacao": "ATIVA"
+ },
+ "27084098000169": {
+  "cnpj": "27084098000169",
+  "razao_social": "TRANSFEERA INSTITUICAO DE PAGAMENTO S.A",
+  "cnae_principal": {
+   "codigo": "6499999",
+   "descricao": "Outras atividades de serviços financeiros não especificadas anteriormente"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6619399",
+    "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "8291100",
+    "descricao": "Atividades de cobranças e informações cadastrais"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 9431220.0,
+  "municipio": "CURITIBA",
+  "uf": "PR",
+  "data_abertura": "2017-02-09",
+  "situacao": "ATIVA"
+ },
+ "05813794000126": {
+  "cnpj": "05813794000126",
+  "razao_social": "KOBANA TECNOLOGIA LTDA",
+  "cnae_principal": {
+   "codigo": "6202300",
+   "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6201501",
+    "descricao": "Desenvolvimento de programas de computador sob encomenda"
+   },
+   {
+    "codigo": "6462000",
+    "descricao": "Holdings de instituições não-financeiras"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 2245357.0,
+  "municipio": "BARUERI",
+  "uf": "SP",
+  "data_abertura": "2003-07-25",
+  "situacao": "ATIVA"
+ },
+ "09089356000118": {
+  "cnpj": "09089356000118",
+  "razao_social": "EFI S.A. - INSTITUICAO DE PAGAMENTO",
+  "cnae_principal": {
+   "codigo": "6619399",
+   "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "4751201",
+    "descricao": "Comércio varejista especializado de equipamentos e suprimentos de informática"
+   },
+   {
+    "codigo": "6311900",
+    "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
+   },
+   {
+    "codigo": "7740300",
+    "descricao": "Gestão de ativos intangíveis não-financeiros"
+   },
+   {
+    "codigo": "8299702",
+    "descricao": "Emissão de vales-alimentação, vales-transporte e similares"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 48226636.0,
+  "municipio": "OURO PRETO",
+  "uf": "MG",
+  "data_abertura": "2007-09-27",
+  "situacao": "ATIVA"
+ },
+ "35486142000195": {
+  "cnpj": "35486142000195",
+  "razao_social": "NOMAD INTERNATIONAL PAYMENTS LTDA",
+  "cnae_principal": {
+   "codigo": "6209100",
+   "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6619302",
+    "descricao": "Correspondentes de instituições financeiras"
+   },
+   {
+    "codigo": "6619399",
+    "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "8211300",
+    "descricao": "Serviços combinados de escritório e apoio administrativo"
+   },
+   {
+    "codigo": "8219999",
+    "descricao": "Preparação de documentos e serviços especializados de apoio administrativo não especificados anteriormente"
+   },
+   {
+    "codigo": "8291100",
+    "descricao": "Atividades de cobranças e informações cadastrais"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 5480000.0,
+  "municipio": "CAMPINAS",
+  "uf": "SP",
+  "data_abertura": "2019-11-12",
+  "situacao": "ATIVA"
+ },
+ "13935893000109": {
+  "cnpj": "13935893000109",
+  "razao_social": "CELCOIN INSTITUICAO DE PAGAMENTO S.A.",
+  "cnae_principal": {
+   "codigo": "6202300",
+   "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "4751201",
+    "descricao": "Comércio varejista especializado de equipamentos e suprimentos de informática"
+   },
+   {
+    "codigo": "6190699",
+    "descricao": "Outras atividades de telecomunicações não especificadas anteriormente"
+   },
+   {
+    "codigo": "6201501",
+    "descricao": "Desenvolvimento de programas de computador sob encomenda"
+   },
+   {
+    "codigo": "6203100",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+   },
+   {
+    "codigo": "6204000",
+    "descricao": "Consultoria em tecnologia da informação"
+   },
+   {
+    "codigo": "6209100",
+    "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+   },
+   {
+    "codigo": "6399200",
+    "descricao": "Outras atividades de prestação de serviços de informação não especificadas anteriormente"
+   },
+   {
+    "codigo": "6619304",
+    "descricao": "Caixas eletrônicos"
+   },
+   {
+    "codigo": "6619399",
+    "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "8299799",
+    "descricao": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 85126504.0,
+  "municipio": "BARUERI",
+  "uf": "SP",
+  "data_abertura": "2011-06-17",
+  "situacao": "ATIVA"
+ },
+ "32402502000135": {
+  "cnpj": "32402502000135",
+  "razao_social": "QI SOCIEDADE DE CREDITO DIRETO S.A.",
+  "cnae_principal": {
+   "codigo": "6499999",
+   "descricao": "Outras atividades de serviços financeiros não especificadas anteriormente"
+  },
+  "cnaes_secundarios": [],
+  "porte": "DEMAIS",
+  "capital_social": 100000000.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2019-01-10",
+  "situacao": "ATIVA"
+ },
+ "53720128000196": {
+  "cnpj": "53720128000196",
+  "razao_social": "CONTA SIMPLES SOCIEDADE DE CREDITO DIRETO S.A.",
+  "cnae_principal": {
+   "codigo": "6499999",
+   "descricao": "Outras atividades de serviços financeiros não especificadas anteriormente"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6202300",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+   },
+   {
+    "codigo": "6209100",
+    "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+   },
+   {
+    "codigo": "6399200",
+    "descricao": "Outras atividades de prestação de serviços de informação não especificadas anteriormente"
+   },
+   {
+    "codigo": "6613400",
+    "descricao": "Administração de cartões de crédito"
+   },
+   {
+    "codigo": "6619399",
+    "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "8291100",
+    "descricao": "Atividades de cobranças e informações cadastrais"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 96671380.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2024-01-30",
+  "situacao": "ATIVA"
+ },
+ "32223020000118": {
+  "cnpj": "32223020000118",
+  "razao_social": "FLASH TECNOLOGIA E INSTITUICAO DE PAGAMENTO LTDA",
+  "cnae_principal": {
+   "codigo": "8299702",
+   "descricao": "Emissão de vales-alimentação, vales-transporte e similares"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "6201502",
+    "descricao": "Web design"
+   },
+   {
+    "codigo": "6203100",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+   },
+   {
+    "codigo": "6311900",
+    "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
+   },
+   {
+    "codigo": "6319400",
+    "descricao": "Portais, provedores de conteúdo e outros serviços de informação na internet"
+   },
+   {
+    "codigo": "6613400",
+    "descricao": "Administração de cartões de crédito"
+   },
+   {
+    "codigo": "6619302",
+    "descricao": "Correspondentes de instituições financeiras"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "7911200",
+    "descricao": "Agências de viagens"
+   },
+   {
+    "codigo": "8299799",
+    "descricao": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 672845200.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2018-12-11",
+  "situacao": "ATIVA"
+ },
+ "33449007000144": {
+  "cnpj": "33449007000144",
+  "razao_social": "EMPRESA BRASILEIRA DE BENEFICIOS E PAGAMENTOS INSTITUICAO DE PAGAMENTO LTDA",
+  "cnae_principal": {
+   "codigo": "8299702",
+   "descricao": "Emissão de vales-alimentação, vales-transporte e similares"
+  },
+  "cnaes_secundarios": [
+   {
+    "codigo": "5229099",
+    "descricao": "Outras atividades auxiliares dos transportes terrestres não especificadas anteriormente"
+   },
+   {
+    "codigo": "6202300",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+   },
+   {
+    "codigo": "6203100",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+   },
+   {
+    "codigo": "6399200",
+    "descricao": "Outras atividades de prestação de serviços de informação não especificadas anteriormente"
+   },
+   {
+    "codigo": "6462000",
+    "descricao": "Holdings de instituições não-financeiras"
+   },
+   {
+    "codigo": "6499999",
+    "descricao": "Outras atividades de serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "6619302",
+    "descricao": "Correspondentes de instituições financeiras"
+   },
+   {
+    "codigo": "6619399",
+    "descricao": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente"
+   },
+   {
+    "codigo": "7020400",
+    "descricao": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica"
+   },
+   {
+    "codigo": "7490104",
+    "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+   },
+   {
+    "codigo": "8211300",
+    "descricao": "Serviços combinados de escritório e apoio administrativo"
+   },
+   {
+    "codigo": "8291100",
+    "descricao": "Atividades de cobranças e informações cadastrais"
+   }
+  ],
+  "porte": "DEMAIS",
+  "capital_social": 178728200.0,
+  "municipio": "SAO PAULO",
+  "uf": "SP",
+  "data_abertura": "2019-04-24",
+  "situacao": "ATIVA"
+ }
+}
