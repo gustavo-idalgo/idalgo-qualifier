@@ -1,0 +1,11 @@
+# Casos do eval (T8). Preenchido pelo Idalgo: cerca de 20 empresas reais.
+# Para cada uma: o CNPJ, se você acha que ela deveria qualificar para o ICP e por quê.
+# Misture: fintechs B2B do Sudeste, bancos grandes, empresas de software sem atividade financeira,
+# empresas de outros setores, empresas fora do Sudeste e pelo menos uma inativa.
+# Não use clientes de empresas onde você trabalhou.
+#
+# Exemplo (apague e troque pelos seus):
+# [[caso]]
+# cnpj = "00.000.000/0001-91"
+# esperado = false
+# motivo = "Banco muito grande e fora do Sudeste; não é cliente de uma startup de GTM."
