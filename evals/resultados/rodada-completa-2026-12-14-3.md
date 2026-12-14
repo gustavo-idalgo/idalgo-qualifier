@@ -17,4 +17,4 @@ Pedido com os 27 casos, numa sessão nova do Claude Code, com a ferramenta quali
 Na 2ª rodada, sem a F4, o assistente pulou a nota em 18 de 22 empresas. Com a F4, 0 de 27. A correção funcionou.
 
 ## Revisão humana
-Pendente: o Idalgo confere a resposta da sessão.
+O Idalgo conferiu a resposta e concordou com o resultado (2026-12-14).
