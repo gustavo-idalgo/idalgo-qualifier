@@ -94,6 +94,13 @@ Cada critério devolve o motivo em texto. Exemplo: "+40: atividade principal 649
 - Fluxo: se não estiver qualificada, não envia (requisito). Se estiver: procura pelo `cnpj`; se achar, atualiza com `PATCH /crm/v3/objects/companies/{id}`; se não, cria com `POST /crm/v3/objects/companies` (`name` = razão social). Devolve o link do registro.
 - Token em variável de ambiente (`HUBSPOT_TOKEN`), lido de um `.env` fora do Git (R4). Mensagens de erro nunca mostram o token.
 
+## 6a. Duplicados e resiliência (2026-12-14, achados do quiz)
+
+- Antes de criar, além da busca por CNPJ, o envio procura empresa sem CNPJ com o mesmo nome (`name` igual à razão social). Se achar, não cria nem altera: devolve `acao: "possivel_duplicado"` com o link do registro existente. Juntar registros fica com uma pessoa, porque um registro feito à mão pode ter dados que o time digitou.
+- Novas tentativas: até 3 tentativas para 429, 5xx e erro de rede, com espera de 1, 2 e 4 segundos (ou o `Retry-After` da resposta, quando vier). Vale para BrasilAPI e HubSpot.
+- Cache: respostas da BrasilAPI ficam em memória por 24 horas dentro do servidor. O `portalId` do HubSpot é buscado uma vez por cliente.
+- Fora desta versão: fila que retoma de onde parou e painel de monitoramento.
+
 ## 6b. F4. qualificar_empresas
 
 - Entrada: `cnpjs` (lista) e `enviar` (padrão: falso).

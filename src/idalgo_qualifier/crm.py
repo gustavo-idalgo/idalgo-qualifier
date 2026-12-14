@@ -5,6 +5,7 @@ from pathlib import Path
 
 import httpx
 
+from . import http_util
 from .modelo import Empresa, Resultado
 
 BASE = "https://api.hubapi.com"
@@ -46,6 +47,8 @@ def cliente(token: str | None = None, transport: httpx.BaseTransport | None = No
 
 
 def _checar(r: httpx.Response) -> httpx.Response:
+    if r.status_code == 429:
+        raise ErroCRM("crm_indisponivel", "O CRM limitou o uso (HTTP 429) mesmo depois de novas tentativas. Tente mais tarde.")
     if r.status_code in (401, 403):
         raise ErroCRM("sem_acesso", f"O CRM recusou o acesso (HTTP {r.status_code}). Confira o token e os escopos.")
     if r.status_code >= 500:
@@ -55,7 +58,7 @@ def _checar(r: httpx.Response) -> httpx.Response:
 
 def _pedir(c: httpx.Client, metodo: str, url: str, **kw) -> httpx.Response:
     try:
-        return _checar(c.request(metodo, url, **kw))
+        return _checar(http_util.pedir(c, metodo, url, **kw))
     except httpx.HTTPError as e:
         raise ErroCRM("crm_indisponivel", f"CRM indisponível ({type(e).__name__}).") from e
 
@@ -100,6 +103,21 @@ def enviar(empresa: Empresa, resultado: Resultado, c: httpx.Client) -> dict:
         "/crm/v3/objects/companies/search",
         json={"filterGroups": [{"filters": [{"propertyName": "cnpj", "operator": "EQ", "value": empresa.cnpj}]}], "limit": 1},
     ).json()
+    if not busca.get("results"):
+        manual = _pedir(
+            c,
+            "POST",
+            "/crm/v3/objects/companies/search",
+            json={"filterGroups": [{"filters": [
+                {"propertyName": "name", "operator": "EQ", "value": props["name"]},
+                {"propertyName": "cnpj", "operator": "NOT_HAS_PROPERTY"},
+            ]}], "limit": 1},
+        ).json()
+        if manual.get("results"):
+            id_ = manual["results"][0]["id"]
+            return {"acao": "possivel_duplicado", "id": id_, "cnpj": empresa.cnpj, "nota": resultado.nota,
+                    "link": link(c, id_),
+                    "mensagem": "Já existe um registro sem CNPJ com o mesmo nome. Nada foi criado nem alterado: revise e junte à mão se for a mesma empresa."}
     if busca.get("results"):
         id_ = busca["results"][0]["id"]
         _pedir(c, "PATCH", f"/crm/v3/objects/companies/{id_}", json={"properties": props})
@@ -113,9 +131,14 @@ def enviar(empresa: Empresa, resultado: Resultado, c: httpx.Client) -> dict:
     return {"acao": acao, "id": id_, "cnpj": empresa.cnpj, "nota": resultado.nota, "link": link(c, id_)}
 
 
+_portal: dict[int, int | None] = {}
+
+
 def link(c: httpx.Client, id_: str) -> str | None:
-    r = _pedir(c, "GET", "/account-info/v3/details")
-    portal = r.json().get("portalId") if r.status_code == 200 else None
+    if id(c) not in _portal:
+        r = _pedir(c, "GET", "/account-info/v3/details")
+        _portal[id(c)] = r.json().get("portalId") if r.status_code == 200 else None
+    portal = _portal[id(c)]
     return f"https://app.hubspot.com/contacts/{portal}/record/0-2/{id_}" if portal else None
 
 

@@ -1,13 +1,18 @@
 """F1. Busca os dados públicos de uma empresa pelo CNPJ (BrasilAPI)."""
 
 import re
+import time
 
 import httpx
+
+from . import http_util
 
 from .modelo import Cnae, Empresa
 
 URL = "https://brasilapi.com.br/api/cnpj/v1/{cnpj}"
 TIMEOUT = 15.0
+CACHE_SEGUNDOS = 24 * 3600
+_cache: dict[str, tuple[float, "Empresa"]] = {}
 
 
 class ErroBusca(Exception):
@@ -68,10 +73,13 @@ def buscar_empresa(cnpj: str, client: httpx.Client | None = None) -> Empresa:
     numero = limpar_cnpj(cnpj)
     if not cnpj_valido(numero):
         raise ErroBusca("cnpj_invalido", f"CNPJ inválido: {cnpj!r}. Confira os 14 dígitos.")
+    guardado = _cache.get(numero)
+    if guardado and time.monotonic() - guardado[0] < CACHE_SEGUNDOS:
+        return guardado[1]
     dono = client is None
     client = client or httpx.Client(timeout=TIMEOUT)
     try:
-        resposta = client.get(URL.format(cnpj=numero))
+        resposta = http_util.pedir(client, "GET", URL.format(cnpj=numero))
     except httpx.HTTPError as e:
         raise ErroBusca("fonte_indisponivel", f"Fonte de dados indisponível ({type(e).__name__}). Tente de novo.") from e
     finally:
@@ -79,6 +87,10 @@ def buscar_empresa(cnpj: str, client: httpx.Client | None = None) -> Empresa:
             client.close()
     if resposta.status_code == 404:
         raise ErroBusca("nao_encontrado", f"CNPJ {numero} não encontrado na fonte.")
+    if resposta.status_code == 429:
+        raise ErroBusca("fonte_indisponivel", "Fonte de dados limitou o uso (HTTP 429) mesmo depois de novas tentativas. Tente mais tarde.")
     if resposta.status_code != 200:
         raise ErroBusca("fonte_indisponivel", f"Fonte de dados respondeu com erro {resposta.status_code}.")
-    return para_empresa(resposta.json())
+    empresa = para_empresa(resposta.json())
+    _cache[numero] = (time.monotonic(), empresa)
+    return empresa

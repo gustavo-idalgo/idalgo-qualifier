@@ -66,3 +66,29 @@ def test_fonte_indisponivel(handler):
 def test_validacao_de_digitos():
     assert cnpj_valido("00000000000191")
     assert not cnpj_valido("00000000000192")
+
+
+def test_tenta_de_novo_em_429_e_depois_acerta(sem_espera_e_sem_cache):
+    respostas = iter([httpx.Response(429, headers={"Retry-After": "3"}), httpx.Response(503), httpx.Response(200, json=BB)])
+    e = buscar_empresa("00000000000191", client=cliente(lambda r: next(respostas)))
+    assert e.razao_social == "BANCO DO BRASIL SA"
+    assert sem_espera_e_sem_cache == [3.0, 2]
+
+
+def test_429_persistente_vira_fonte_indisponivel():
+    with pytest.raises(ErroBusca) as e:
+        buscar_empresa("00000000000191", client=cliente(lambda r: httpx.Response(429)))
+    assert e.value.tipo == "fonte_indisponivel"
+
+
+def test_cache_evita_segunda_consulta():
+    chamadas = []
+
+    def h(req):
+        chamadas.append(1)
+        return httpx.Response(200, json=BB)
+
+    c = cliente(h)
+    buscar_empresa("00000000000191", client=c)
+    buscar_empresa("00.000.000/0001-91", client=c)
+    assert len(chamadas) == 1

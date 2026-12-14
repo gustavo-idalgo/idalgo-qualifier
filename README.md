@@ -27,9 +27,11 @@ A nota é calculada por regras, e não pela IA, para que cada resultado possa se
 
 Avaliei em três camadas:
 
-1. Testes automáticos (35) para cada cenário da spec.
+1. Testes automáticos (41) para cada cenário da spec.
 2. Eval da pontuação com 27 empresas reais, cada uma com o meu julgamento de "qualifica ou não". Testei cortes de 60, 70 e 80 e tetos de capital de R$ 50 milhões, R$ 200 milhões e R$ 1 bilhão.
 3. Rodada completa com o assistente, conferida por um juiz com rubrica de 4 critérios (ordem das ferramentas, nada inventado, nota explicada e CRM certo) e por mim.
+
+O quiz técnico que fiz sobre o projeto ainda encontrou dois riscos, já corrigidos: registros criados à mão sem CNPJ viravam duplicados (agora voltam como "possível duplicado" para revisão humana), e as chamadas às APIs não tinham novas tentativas nem cache (agora tentam de novo em limite de uso ou erro e guardam os dados da fonte por 24 horas).
 
 O que o eval mostrou:
 
@@ -59,6 +61,8 @@ Para enviar ao HubSpot:
 3. Crie as propriedades da empresa: `uv run python -m idalgo_qualifier.crm`.
 
 ## Próximos passos
+
+- Fila que retoma de onde parou e painel com taxa de erro, para volumes maiores.
 
 - Pesquisa com IA na web para reconhecer fintechs que aparecem na Receita só como software.
 - Outros CRMs além do HubSpot.

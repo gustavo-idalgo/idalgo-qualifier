@@ -20,8 +20,9 @@ def empresa(**kw):
 class CRMFalso:
     """Simula as rotas do HubSpot usadas por enviar()."""
 
-    def __init__(self, existentes=None, status=None):
+    def __init__(self, existentes=None, status=None, manuais=None):
         self.existentes = existentes or {}
+        self.manuais = manuais or {}
         self.status = status
         self.chamadas = []
 
@@ -32,7 +33,11 @@ class CRMFalso:
             return httpx.Response(self.status)
         corpo = json.loads(req.content) if req.content else {}
         if req.url.path.endswith("/companies/search"):
-            cnpj = corpo["filterGroups"][0]["filters"][0]["value"]
+            f = corpo["filterGroups"][0]["filters"]
+            if f[0]["propertyName"] == "name":
+                nome = f[0]["value"]
+                return httpx.Response(200, json={"results": [{"id": self.manuais[nome]}] if nome in self.manuais else []})
+            cnpj = f[0]["value"]
             res = [{"id": self.existentes[cnpj]}] if cnpj in self.existentes else []
             return httpx.Response(200, json={"results": res})
         if req.method == "POST" and req.url.path == "/crm/v3/objects/companies":
@@ -93,3 +98,37 @@ def test_token_ausente(monkeypatch):
     with pytest.raises(crm.ErroCRM) as err:
         crm.cliente()
     assert err.value.tipo == "sem_acesso"
+
+
+# Cenário: possível duplicado criado à mão
+def test_registro_manual_sem_cnpj_vira_possivel_duplicado():
+    falso = CRMFalso(manuais={"EMPRESA TESTE": "777"})
+    e = empresa()
+    r = crm.enviar(e, pontuar(e), cliente(falso))
+    assert r["acao"] == "possivel_duplicado" and r["id"] == "777"
+    assert ("POST", "/crm/v3/objects/companies") not in falso.chamadas
+    assert not any(m == "PATCH" for m, _ in falso.chamadas)
+
+
+def test_crm_tenta_de_novo_em_429(sem_espera_e_sem_cache):
+    base = CRMFalso()
+    primeiras = iter([httpx.Response(429), httpx.Response(429)])
+
+    def h(req):
+        try:
+            return next(primeiras)
+        except StopIteration:
+            return base(req)
+
+    e = empresa()
+    r = crm.enviar(e, pontuar(e), cliente(h))
+    assert r["acao"] == "criada" and len(sem_espera_e_sem_cache) == 2
+
+
+def test_portal_buscado_uma_vez_por_cliente():
+    falso = CRMFalso()
+    c = cliente(falso)
+    e1, e2 = empresa(), empresa(cnpj="27084098000169", razao_social="OUTRA")
+    crm.enviar(e1, pontuar(e1), c)
+    crm.enviar(e2, pontuar(e2), c)
+    assert falso.chamadas.count(("GET", "/account-info/v3/details")) == 1

@@ -142,6 +142,8 @@ def qualificar_empresas(cnpjs: list[str], enviar: bool = False) -> list[dict]:
                     cliente_crm = cliente_crm or crm.cliente()
                     res = crm.enviar(e, r, cliente_crm)
                     linha["crm"] = {"acao": res["acao"], "link": res["link"]}
+                    if "mensagem" in res:
+                        linha["crm"]["mensagem"] = res["mensagem"]
                     _registrar("qualificar_empresas:enviar", e.cnpj, res["acao"])
                 except crm.ErroCRM as err:
                     linha["erro"] = {"tipo": err.tipo, "mensagem": str(err)}

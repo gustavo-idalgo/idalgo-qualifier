@@ -14,6 +14,7 @@ Um servidor MCP que ajuda um time comercial B2B a qualificar contas. Conectado a
 - R2. Nada inventado: todo dado na resposta vem de uma ferramenta. Se a fonte não tem o dado, a resposta diz que não tem.
 - R3. A nota é calculada por regras, não pela IA, para que cada resultado possa ser testado e explicado.
 - R4. Chaves de acesso (como o token do CRM) ficam fora do repositório.
+- R7. Resiliência (adicionado em 2026-12-14, depois do quiz): quando uma API responde com limite de uso (429), erro de servidor (5xx) ou demora, o projeto tenta de novo algumas vezes, esperando mais a cada vez. Dados da fonte já buscados ficam guardados por um tempo, para não consultar o mesmo CNPJ de novo.
 
 ## ICP de exemplo
 
@@ -89,6 +90,13 @@ Cenário: empresa não qualificada
   Dado uma empresa classificada como não qualificada
   Quando o assistente chama enviar_para_crm
   Então nada é enviado e a ferramenta explica o motivo
+
+Cenário: possível duplicado criado à mão (adicionado em 2026-12-14)
+  Dado uma empresa qualificada cujo CNPJ não está no CRM
+  E um registro sem CNPJ com o mesmo nome já existe no CRM
+  Quando o assistente chama enviar_para_crm
+  Então nada é criado nem alterado
+  E a ferramenta devolve "possível duplicado" com o link do registro existente, para revisão humana
 
 Cenário: CRM sem acesso
   Dado que o token do CRM está ausente ou inválido
