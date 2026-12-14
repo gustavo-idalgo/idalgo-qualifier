@@ -1,0 +1,22 @@
+# ICP de exemplo: serviços financeiros e fintechs B2B, de porte médio, no Sudeste (design 5).
+corte = 70  # R5; calibrado pelo eval (R6)
+
+[atividade]
+pontos = 40
+divisoes_financeiras = ["64", "66"]          # seguros (65) fora
+pontos_software_com_financeiro = 30
+divisoes_software = ["62", "63"]
+
+[tamanho]
+pontos = 30
+pontos_fora_da_faixa = 15
+porte = "DEMAIS"
+capital_minimo = 500_000
+capital_maximo = 50_000_000
+
+[regiao]
+pontos = 30
+ufs = ["SP", "RJ", "MG", "ES"]
+
+[situacao]
+exigida = "ATIVA"

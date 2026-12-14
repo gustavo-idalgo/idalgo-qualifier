@@ -35,3 +35,21 @@ async def test_buscar_empresa_cnpj_invalido_vira_erro_da_ferramenta():
         result = await client.call_tool("buscar_empresa", {"cnpj": "123"})
     assert result.is_error
     assert "cnpj_invalido" in result.content[0].text
+
+
+@pytest.mark.anyio
+async def test_pontuar_icp_aceita_a_saida_de_buscar_empresa():
+    from dataclasses import asdict
+
+    from idalgo_qualifier.modelo import Cnae, Empresa
+
+    e = Empresa(cnpj="00000000000191", cnae_principal=Cnae("6499999", "x"), porte="DEMAIS",
+                capital_social=5_000_000.0, uf="RJ", situacao="ATIVA")
+    async with Client(mcp) as client:
+        result = await client.call_tool("pontuar_icp", {"empresa": asdict(e)})
+    assert not result.is_error
+    import json
+
+    dados = json.loads(result.content[0].text)
+    assert dados["nota"] == 100
+    assert dados["qualificada"] is True
