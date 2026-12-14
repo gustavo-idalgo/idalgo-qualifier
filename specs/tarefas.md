@@ -25,7 +25,7 @@ Cada tarefa vira um commit (ou PR) e cita o que atende. Uma tarefa só começa q
 
 ## Etapa 4: publicação
 
-- [ ] **T11. Repositório público.** Revisar que não há token, dado pessoal nem nome de empresa onde trabalhou; README com como rodar e o resultado do eval; publicar no GitHub dele. Libera a tarefa T31 do portfólio.
+- [x] **T11. Repositório público.** Revisar que não há token, dado pessoal nem nome de empresa onde trabalhou; README com como rodar e o resultado do eval; publicar no GitHub dele. Libera a tarefa T31 do portfólio. Publicado em 2026-12-14: https://github.com/gustavo-idalgo/idalgo-qualifier
 
 ## Depois da v1
 - Pesquisa de sinais de compra com IA na web, inclusive para reconhecer fintechs registradas só como software (limite visto no eval).
