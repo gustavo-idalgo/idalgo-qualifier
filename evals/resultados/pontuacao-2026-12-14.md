@@ -9,12 +9,12 @@
 | 60 | R$ 50 mi | 27/27 | 0 | 0 |
 | 60 | R$ 200 mi | 23/27 | 4 | 0 |
 | 60 | R$ 1,000 mi | 18/27 | 9 | 0 |
-| 70 | R$ 50 mi (atual) | 27/27 | 0 | 0 |
-| 70 | R$ 200 mi | 24/27 | 3 | 0 |
-| 70 | R$ 1,000 mi | 20/27 | 7 | 0 |
-| 80 | R$ 50 mi | 26/27 | 0 | 1 |
-| 80 | R$ 200 mi | 23/27 | 3 | 1 |
-| 80 | R$ 1,000 mi | 20/27 | 6 | 1 |
+| 70 | R$ 50 mi (atual) | 26/27 | 0 | 1 |
+| 70 | R$ 200 mi | 23/27 | 3 | 1 |
+| 70 | R$ 1,000 mi | 20/27 | 6 | 1 |
+| 80 | R$ 50 mi | 25/27 | 0 | 2 |
+| 80 | R$ 200 mi | 22/27 | 3 | 2 |
+| 80 | R$ 1,000 mi | 20/27 | 5 | 2 |
 
 ## Detalhe na configuração atual (corte 70, teto R$ 50 mi)
 
@@ -39,7 +39,7 @@
 | Ambev | não | não | 0 | ✓ acerto | capital R$ 58.308.215.000 acima de R$ 50.000.000: grande demais para o ICP; não qualifica, independentemente dos outros critérios |
 | Natura | não | não | 0 | ✓ acerto | capital R$ 6.000.000.000 acima de R$ 50.000.000: grande demais para o ICP; não qualifica, independentemente dos outros critérios |
 | Transfeera | qualifica | qualifica | 70 | ✓ acerto | +40: atividade principal 6499-9/99, serviços financeiros; +30: porte DEMAIS e capital R$ 9.431.220 na faixa de R$ 500.000 a R$ 50.000.000; 0: PR, fora do Sudeste |
-| Kobana | qualifica | qualifica | 90 | ✓ acerto | +30: atividade principal 6202-3/00 (software ou dados) com atividade financeira secundária 6462-0/00; +30: porte DEMAIS e capital R$ 2.245.357 na faixa de R$ 500.000 a R$ 50.000.000; +30: SP, no Sudeste |
+| Kobana | qualifica | não | 60 | ✗ erro | 0: atividade principal 6202-3/00 fora do ICP; +30: porte DEMAIS e capital R$ 2.245.357 na faixa de R$ 500.000 a R$ 50.000.000; +30: SP, no Sudeste |
 | Efí | qualifica | qualifica | 100 | ✓ acerto | +40: atividade principal 6619-3/99, serviços financeiros; +30: porte DEMAIS e capital R$ 48.226.636 na faixa de R$ 500.000 a R$ 50.000.000; +30: MG, no Sudeste |
 | Husky | qualifica | qualifica | 90 | ✓ acerto | +30: atividade principal 6209-1/00 (software ou dados) com atividade financeira secundária 6619-3/02; +30: porte DEMAIS e capital R$ 5.480.000 na faixa de R$ 500.000 a R$ 50.000.000; +30: SP, no Sudeste |
 | Celcoin | não | não | 0 | ✓ acerto | capital R$ 85.126.504 acima de R$ 50.000.000: grande demais para o ICP; não qualifica, independentemente dos outros critérios |
@@ -48,9 +48,10 @@
 | Flash | não | não | 0 | ✓ acerto | capital R$ 672.845.200 acima de R$ 50.000.000: grande demais para o ICP; não qualifica, independentemente dos outros critérios |
 | Caju | não | não | 0 | ✓ acerto | capital R$ 178.728.200 acima de R$ 50.000.000: grande demais para o ICP; não qualifica, independentemente dos outros critérios |
 
-## Leitura e decisão (2026-12-14)
+## Leitura e decisões (2026-12-14)
 
-- Escolha: manter corte 70 e teto de R$ 50 milhões (27/27). Corte 60 empata; 70 fica por exigir atividade e mais um critério completo. Corte 80 perde a Transfeera (PR, nota 70). Tetos maiores deixam passar fintechs grandes que o Idalgo não considera ICP.
-- Cuidado 1: o "esperado" foi dado depois de ver as notas da regra nova, então o 27/27 está otimista. Os próximos casos devem ser julgados antes de rodar a pontuação.
-- Cuidado 2: a Kobana acerta pelo motivo errado. O CNAE secundário dela é 6462-0/00 (holdings), que está na divisão 64 mas não é serviço financeiro. Candidato a ajuste: tirar holdings (646) da regra de atividade. Pendente de decisão do Idalgo.
-- Cuidado 3: não há caso de empresa inativa com CNPJ conferido; esse cenário fica coberto só pelos testes automáticos.
+- Rodada 1 (antes de tirar holdings): corte 70 e teto R$ 50 mi com 27/27. A Kobana acertava pelo motivo errado: o CNAE secundário dela é 6462-0/00 (holdings), na divisão 64, mas não é serviço financeiro.
+- Rodada 2 (esta): holdings (grupo 646) fora da regra de atividade, por decisão do Idalgo. Corte 70 cai para 26/27: a Kobana vira falso negativo (nota 60), porque nos dados da Receita ela é só empresa de software. Corte 60 volta a 27/27.
+- Decisão do corte: pendente com o Idalgo (manter 70 e aceitar a Kobana como limite da regra, ou baixar para 60).
+- Cuidado: o "esperado" foi dado depois de ver as notas, então os acertos estão otimistas. Próximos casos devem ser julgados antes de rodar.
+- Sem caso de empresa inativa com CNPJ conferido; esse cenário fica nos testes automáticos.

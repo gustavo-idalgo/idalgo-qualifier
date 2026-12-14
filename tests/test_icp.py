@@ -82,3 +82,9 @@ def test_corte_exato_qualifica():
     # 40 + 0 + 30 = 70
     r = pontuar(empresa(porte="EMPRESA DE PEQUENO PORTE"))
     assert r.nota == 70 and r.qualificada
+
+
+def test_holding_nao_conta_como_financeira():
+    r = pontuar(empresa(cnae_principal=Cnae("6202300"), cnaes_secundarios=(Cnae("6462000"),)))
+    assert pontos(r)["atividade"] == 0
+    assert pontos(pontuar(empresa(cnae_principal=Cnae("6462000"))))["atividade"] == 0

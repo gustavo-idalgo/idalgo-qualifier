@@ -79,6 +79,11 @@ def main():
     pasta = AQUI / "resultados"
     pasta.mkdir(exist_ok=True)
     arq = pasta / f"pontuacao-{date.today().isoformat()}.md"
+    if arq.exists():
+        n_ = 2
+        while (pasta / f"pontuacao-{date.today().isoformat()}-{n_}.md").exists():
+            n_ += 1
+        arq = pasta / f"pontuacao-{date.today().isoformat()}-{n_}.md"
     arq.write_text("\n".join(out) + "\n", encoding="utf-8")
     print("\n".join(out[:4 + 3 + len(CORTES) * len(TETOS)]))
     print(f"\nRelatório: {arq}")

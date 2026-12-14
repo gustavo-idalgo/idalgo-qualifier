@@ -16,14 +16,20 @@ def _brl(valor: float) -> str:
     return f"R$ {valor:,.0f}".replace(",", ".")
 
 
+def _financeira(cnae, c: dict) -> bool:
+    return cnae.divisao in c["divisoes_financeiras"] and not any(
+        cnae.codigo.startswith(g) for g in c.get("grupos_excluidos", [])
+    )
+
+
 def _atividade(e: Empresa, c: dict) -> ResultadoCriterio:
     if e.cnae_principal is None:
         return ResultadoCriterio("atividade", 0, "0: atividade principal não disponível na fonte")
     p = e.cnae_principal
-    if p.divisao in c["divisoes_financeiras"]:
+    if _financeira(p, c):
         return ResultadoCriterio("atividade", c["pontos"], f"+{c['pontos']}: atividade principal {p.formatado}, serviços financeiros")
     if p.divisao in c["divisoes_software"]:
-        fin = [s for s in e.cnaes_secundarios if s.divisao in c["divisoes_financeiras"]]
+        fin = [s for s in e.cnaes_secundarios if _financeira(s, c)]
         if fin:
             n = c["pontos_software_com_financeiro"]
             return ResultadoCriterio("atividade", n, f"+{n}: atividade principal {p.formatado} (software ou dados) com atividade financeira secundária {fin[0].formatado}")

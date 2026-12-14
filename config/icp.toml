@@ -4,6 +4,7 @@ corte = 70  # R5; calibrado pelo eval (R6)
 [atividade]
 pontos = 40
 divisoes_financeiras = ["64", "66"]          # seguros (65) fora
+grupos_excluidos = ["646"]                   # holdings e sociedades de participação: não são serviço financeiro
 pontos_software_com_financeiro = 30
 divisoes_software = ["62", "63"]
 
