@@ -96,6 +96,26 @@ Cenário: CRM sem acesso
   Então recebe um erro claro, sem expor o token
 ```
 
+### F4. qualificar_empresas (adicionada em 2026-12-14, depois do eval)
+Recebe uma lista de CNPJs e, para cada um, faz no servidor a busca (F1), a nota (F2) e, se pedido, o envio das qualificadas (F3). Devolve uma linha por empresa. Motivo: na 2ª rodada do eval, com 22 empresas, o assistente pulou a ferramenta de nota em 18 e aplicou a regra sozinho, o que contraria R3.
+
+```gherkin
+Cenário: lista de empresas sem envio
+  Dado uma lista de CNPJs
+  Quando o assistente chama qualificar_empresas sem pedir envio
+  Então recebe, para cada CNPJ, razão social, nota, qualificada ou não e os motivos, e nada vai para o CRM
+
+Cenário: lista com envio
+  Dado uma lista de CNPJs
+  Quando o assistente chama qualificar_empresas pedindo envio
+  Então só as qualificadas vão para o CRM, e a linha de cada uma traz a ação e o link
+
+Cenário: erro em uma empresa
+  Dado uma lista com um CNPJ inválido ou não encontrado
+  Quando o assistente chama qualificar_empresas
+  Então a linha desse CNPJ traz o erro e as outras empresas são processadas normalmente
+```
+
 ## Avaliação (evals)
 
 - A1. Testes automáticos de F2: cada cenário acima vira um teste com resposta exata.

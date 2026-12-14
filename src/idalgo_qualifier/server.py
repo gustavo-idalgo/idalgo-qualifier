@@ -15,8 +15,10 @@ from .modelo import Cnae, Empresa
 mcp = MCPServer(
     "idalgo-qualifier",
     instructions=(
-        "Qualifica contas B2B por ICP. Use buscar_empresa para obter os dados públicos "
-        "pelo CNPJ, pontuar_icp para a nota e enviar_para_crm só para as qualificadas."
+        "Qualifica contas B2B por ICP. Para mais de uma empresa, use qualificar_empresas com a lista "
+        "de CNPJs: ela busca, dá a nota e, se pedido, envia ao CRM, tudo no servidor. Para uma empresa, "
+        "pode usar buscar_empresa, pontuar_icp e enviar_para_crm. Nunca calcule a nota por conta própria: "
+        "ela sempre vem das ferramentas."
     ),
 )
 
@@ -108,6 +110,47 @@ def enviar_para_crm(empresa: dict) -> dict:
         raise ToolError(f"[{err.tipo}] {err}") from err
     _registrar("enviar_para_crm", e.cnpj, r["acao"])
     return r
+
+
+@mcp.tool()
+def qualificar_empresas(cnpjs: list[str], enviar: bool = False) -> list[dict]:
+    """Qualifica uma lista de empresas pelo ICP, uma linha por CNPJ. Use sempre que houver mais de uma empresa.
+
+    Para cada CNPJ: busca os dados públicos, calcula a nota por regras e, se enviar=true,
+    manda ao CRM só as qualificadas. Tudo acontece no servidor: não recalcule nem complete nada.
+    Cada linha traz cnpj, razao_social, nota, qualificada, motivos e, quando houver, crm (ação e link)
+    ou erro (tipo e mensagem). Um erro numa empresa não impede as outras.
+    """
+    linhas = []
+    cliente_crm = None
+    try:
+        for cnpj in cnpjs:
+            linha: dict = {"cnpj": receita.limpar_cnpj(cnpj)}
+            try:
+                e = receita.buscar_empresa(cnpj)
+                _registrar("qualificar_empresas:buscar", e.cnpj, "ok")
+            except receita.ErroBusca as err:
+                _registrar("qualificar_empresas:buscar", linha["cnpj"], f"erro:{err.tipo}")
+                linhas.append({**linha, "erro": {"tipo": err.tipo, "mensagem": str(err)}})
+                continue
+            r = icp.pontuar(e)
+            _registrar("qualificar_empresas:pontuar", e.cnpj, f"nota {r.nota}")
+            linha.update(razao_social=e.razao_social, nota=r.nota, qualificada=r.qualificada,
+                         motivos=[c.motivo for c in r.criterios])
+            if enviar and r.qualificada:
+                try:
+                    cliente_crm = cliente_crm or crm.cliente()
+                    res = crm.enviar(e, r, cliente_crm)
+                    linha["crm"] = {"acao": res["acao"], "link": res["link"]}
+                    _registrar("qualificar_empresas:enviar", e.cnpj, res["acao"])
+                except crm.ErroCRM as err:
+                    linha["erro"] = {"tipo": err.tipo, "mensagem": str(err)}
+                    _registrar("qualificar_empresas:enviar", e.cnpj, f"erro:{err.tipo}")
+            linhas.append(linha)
+    finally:
+        if cliente_crm is not None:
+            cliente_crm.close()
+    return linhas
 
 
 def main() -> None:

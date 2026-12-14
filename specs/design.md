@@ -94,6 +94,13 @@ Cada critério devolve o motivo em texto. Exemplo: "+40: atividade principal 649
 - Fluxo: se não estiver qualificada, não envia (requisito). Se estiver: procura pelo `cnpj`; se achar, atualiza com `PATCH /crm/v3/objects/companies/{id}`; se não, cria com `POST /crm/v3/objects/companies` (`name` = razão social). Devolve o link do registro.
 - Token em variável de ambiente (`HUBSPOT_TOKEN`), lido de um `.env` fora do Git (R4). Mensagens de erro nunca mostram o token.
 
+## 6b. F4. qualificar_empresas
+
+- Entrada: `cnpjs` (lista) e `enviar` (padrão: falso).
+- Para cada CNPJ, chama as mesmas funções de F1, F2 e F3 dentro do servidor e registra cada passo em `evals/chamadas.jsonl`.
+- Saída: uma lista com `cnpj`, `razao_social`, `nota`, `qualificada`, `motivos` e, quando houver, `crm` (ação e link) ou `erro` (tipo e mensagem).
+- As instruções do servidor dizem para usar F4 quando houver mais de uma empresa. F1, F2 e F3 continuam para uso caso a caso.
+
 ## 7. Testes e evals
 
 - `tests/`: um teste por cenário Gherkin de F1, F2 e F3. F1 e F3 usam respostas gravadas da fonte e do CRM, sem rede.
